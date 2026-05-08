@@ -1,0 +1,142 @@
+.product-card {
+  display: flex;
+  flex-direction: row; 
+  gap: 20px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.product-cover {
+  width: 125px;
+  height: 125px;
+  object-fit: cover; 
+  border-radius: 50%;
+  border: 5px solid #ddd;
+}
+
+.product-info {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.name-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name-area h3 { 
+    margin: 0; 
+    color: #333; 
+}
+
+.delete-btn {
+  background-color: #ff6b6b; 
+  color: white; 
+  border: none; 
+  padding: 5px 10px; 
+  border-radius: 4px; 
+  cursor: pointer;
+}
+
+.inventory-area {
+  background-color: #f8f9fa;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.inventory-text {
+  display: flex; 
+  justify-content: space-between; 
+  font-size: 0.9rem; 
+  margin-bottom: 8px; 
+  color: #555; 
+  font-weight: bold;
+}
+
+.inventory-bg {
+  width: 100%; 
+  height: 12px; 
+  background-color: #e9ecef; 
+  border-radius: 6px; 
+  overflow: hidden; 
+  margin-bottom: 10px;
+}
+
+.inventory-fill {
+  height: 100%; 
+  background-color: #4caf50; 
+  transition: width 0.4s ease;
+}
+
+.add-stock-box {
+  display: flex; 
+  gap: 5px;
+}
+
+.add-stock-box input { 
+    width: 100px; 
+    padding: 5px; 
+    border: 1px solid #ddd; 
+    border-radius: 4px;
+}
+
+.add-stock-box button { 
+    padding: 5px 10px; 
+    background-color: #333; 
+    color: white; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer;
+}
+
+.messege-area { margin-top: 5px; }
+
+.messege-text {
+  background-color: #fff9db; 
+  padding: 10px; 
+  border-radius: 6px; 
+  font-size: 0.95rem; 
+  margin: 0 0 10px 0; 
+  color: #495057; 
+  border-left: 4px solid #fcc419;
+}
+
+.edit-box { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 5px; 
+}
+
+.edit-box textarea { 
+    width: 100%; 
+    height: 80px; 
+    padding: 10px; 
+    border: 1px solid #ddd; 
+    border-radius: 6px; 
+    resize: none; 
+    font-family: inherit;
+}
+
+.edit-btn, .save-btn {
+  align-self: flex-end; 
+  padding: 6px 12px; 
+  border: none; 
+  border-radius: 4px; 
+  cursor: pointer; 
+  font-weight: bold;
+}
+
+.edit-btn { 
+    background-color: #e9ecef; 
+    color: #495057; 
+}
+
+.save-btn { 
+    background-color: #fcc419; 
+    color: #333; 
+}
