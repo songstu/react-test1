@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/songstu/react-test",
+  "homepage": "https://github.com/songstu/react-test1",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
